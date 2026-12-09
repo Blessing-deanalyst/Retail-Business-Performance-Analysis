@@ -26,6 +26,7 @@ Business Recommendations based on this analysis, I propose:
 3.	Performance monitoring: Establish sales and profitability targets and regular reporting and reviews with regional managers. 
 4.	Returns investigation: Examine return reasons, product quality and fulfilment issues. And improve returns reporting to include specific product ID and amount refunded. 
 5.	Geographical performance: Explore opportunities to grow sales and profitability in regions having higher performance.
+
 Skills Applied: Microsoft Excel, Power BI, Data Cleaning, Data Modelling, DAX, Data Visualisation and Business Analysis.
 
 Author: Blessing Souza-Okpofabri
