@@ -11,14 +11,14 @@ Discount Analysis: Profitability across different discount levels.
 Returns Analysis: Returned orders by region and product category.
 
 Key Insights:
-•	Total Sales: €2.33M
-•	Total Profit: €292.30K
-•	Profit Margin: 12.56%
-•	Canada achieved the highest profit margin (20.11%), despite generating less sales revenue than the United States of 12.47%
-•	The West region recorded the highest sales, profits and product returns across all categories
-•	High discount levels were associated with significant losses in the business with discounts from 30% and above recording below 0% profit.  
-•	The lowest sales were observed in the first quarter (February) of every year while the highest sales were observed mostly in the last quarter (November) of every year except for 2023 which had its highest sale in September. 
-•	The business had the most loss in January 2024 with profitability margin of -17.28% and thereafter a positive profit margin in subsequent months.
+Total Sales: €2.33M
+Total Profit: €292.30K
+Profit Margin: 12.56%
+Canada achieved the highest profit margin (20.11%), despite generating less sales revenue than the United States of 12.47%
+The West region recorded the highest sales, profits and product returns across all categories
+High discount levels were associated with significant losses in the business with discounts from 30% and above recording below 0% profit.  
+The lowest sales were observed in the first quarter (February) of every year while the highest sales were observed mostly in the last quarter (November) of every year except for 2023 which had its highest sale in September. 
+The business had the most loss in January 2024 with profitability margin of -17.28% and thereafter a positive profit margin in subsequent months.
 
 Business Recommendations based on this analysis, I propose:
 1.	Discount controls: Introduce discount thresholds and minimum profit-margin requirements. 
