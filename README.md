@@ -1,12 +1,15 @@
 Retail Business Performance Dashboard – Power BI Project 📊
+
 This project analysed retail transaction data to evaluate sales performance, profitability, discounting practices, product performance, geographical trends and customer returns.
-The objective was to identify business performance gaps, explore potential contributing factors and develop recommendations to support better decision-making.
-This interactive dashboard explores key aspects of retail business performance:
-	Key Performance Indicators: Total Sales, Total Profit and Profit Margin.
-	Sales Analysis: Monthly sales trends and country and region performance.
-	Product Performance: Category and product profitability.
-	Discount Analysis: Profitability across different discount levels.
-	Returns Analysis: Returned orders by region and product category.
+
+The objective was to identify business performance gaps, explore potential contributing factors and develop recommendations to support better decision-making. This interactive dashboard explores key aspects of retail business performance:
+
+Key Performance Indicators: Total Sales, Total Profit and Profit Margin.
+Sales Analysis: Monthly sales trends and country and region performance.
+Product Performance: Category and product profitability.
+Discount Analysis: Profitability across different discount levels.
+Returns Analysis: Returned orders by region and product category.
+
 Key Insights:
 •	Total Sales: €2.33M
 •	Total Profit: €292.30K
@@ -16,6 +19,7 @@ Key Insights:
 •	High discount levels were associated with significant losses in the business with discounts from 30% and above recording below 0% profit.  
 •	The lowest sales were observed in the first quarter (February) of every year while the highest sales were observed mostly in the last quarter (November) of every year except for 2023 which had its highest sale in September. 
 •	The business had the most loss in January 2024 with profitability margin of -17.28% and thereafter a positive profit margin in subsequent months.
+
 Business Recommendations based on this analysis, I propose:
 1.	Discount controls: Introduce discount thresholds and minimum profit-margin requirements. 
 2.	Product profitability: Review pricing, supplier costs and consistently loss-making products.
